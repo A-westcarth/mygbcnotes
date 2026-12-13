@@ -1,0 +1,2 @@
+# mygbcnotes
+assingment 1 
