@@ -6,4 +6,5 @@ assingment 1
 - [AtKlass](https://app.atklass.com)
 - [Important Dates](https://www.georgebrown.ca/current-students/important-dates?term=27246&category=131)
 
-- 
+## Course notes
+- [COMP1238 notes](comp1238.md)
